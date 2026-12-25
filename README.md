@@ -31,6 +31,25 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Akshar-u-2077/Akshar-u-2077/output/github-contribution-grid-snake-dark.svg" />
+
+<h3 align="center">🐍 My Contribution Trail</h3>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Akshar-u-2077/Akshar-u-2077/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Akshar-u-2077/Akshar-u-2077/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Akshar-u-2077/Akshar-u-2077/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
+</p>
+
 
 </div>
